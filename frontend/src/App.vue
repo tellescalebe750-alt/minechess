@@ -1,11 +1,14 @@
 <script setup>
-import { TheChessboard } from 'vue3-chessboard'
-import 'vue3-chessboard/style.css'
+import { useAuthStore } from './stores/auth'
+import AppHeader from './components/AppHeader.vue'
+
+const authStore = useAuthStore()
 </script>
 
 <template>
-  <div class="board-wrapper">
-    <TheChessboard />
+  <div id="minechess-app">
+    <AppHeader v-if="authStore.isAuthenticated" />
+    <router-view />
   </div>
 </template>
 
@@ -18,14 +21,12 @@ import 'vue3-chessboard/style.css'
 
 body {
   background-color: #1a1a1a;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  color: #fff;
+  font-family: system-ui, -apple-system, sans-serif;
   min-height: 100vh;
 }
 
-.board-wrapper {
-  width: 560px;
-  height: 560px;
+#minechess-app {
+  min-height: 100vh;
 }
 </style>
