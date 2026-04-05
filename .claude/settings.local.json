@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth:*)",
+      "Bash(git --version)",
+      "Bash(git init:*)",
+      "Bash(gh repo:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git config:*)",
+      "Bash(git push:*)",
+      "Bash(git branch:*)",
+      "Bash(npm --version)",
+      "Bash(cmd.exe /c \"node --version && npm --version\" 2>&1)",
+      "Bash(winget install:*)",
+      "Bash(export PATH=\"$PATH:/c/Program Files/nodejs\")",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Program Files \\(x86\\)/**)",
+      "Bash(find /c -name node.exe)",
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(npm list:*)",
+      "Bash(git:*)",
+      "Bash(java --version)",
+      "Bash(mvn --version)",
+      "Bash(curl -sL \"https://raw.githubusercontent.com/apache/maven-wrapper/master/maven-wrapper-distribution/src/resources/mvnw\" -o mvnw)",
+      "Bash(curl -sL \"https://raw.githubusercontent.com/apache/maven-wrapper/master/maven-wrapper-distribution/src/resources/mvnw.cmd\" -o mvnw.cmd)",
+      "Bash(chmod +x mvnw)",
+      "Bash(ls -la /c/Users/jessi/OneDrive/Anexos/calebe/Projetos/minechess/backend/mvnw*)",
+      "Bash(./mvnw compile:*)"
+    ]
+  }
+}
